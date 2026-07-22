@@ -1,0 +1,9 @@
+#!name=Blued 极速版 - 开屏广告拦截
+#!desc=仅拦截 Blued 极速版开屏广告配置请求，不影响同域其他业务接口。
+
+[URL Rewrite]
+# 开屏广告配置：GET https://argo.blued.cn/blued/splash
+^https:\/\/argo\.blued\.cn\/blued\/splash(?:\?.*)?$ url reject
+
+[MITM]
+hostname = argo.blued.cn
